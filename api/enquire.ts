@@ -130,7 +130,7 @@ export default async function handler(req: any, res: any) {
   if (resend) {
     try {
       await resend.emails.send({
-        from: 'Ahladha Productions <enquiries@ahladha.example>',
+        from: 'Ahladha Productions <onboarding@resend.dev>',
         to: [ADMIN_EMAIL],
         subject: `New Enquiry — ${data.full_name}`,
         text: `
